@@ -1,0 +1,15 @@
+export const ROUTES = {
+  HOME: '/',
+  ROLE_SELECTION: '/get-started',
+  LOGIN: '/login',
+  SIGNUP: '/signup',
+  SEARCH: '/search',
+  SPOT_DETAILS: '/spot/:id',
+  BOOKING: '/booking/:id',
+  BOOKING_CONFIRMATION: '/booking/confirmation/:id',
+  HOST_DASHBOARD: '/dashboard/host',
+  HOST_ADD_LISTING: '/dashboard/host/add-listing',
+  DRIVER_DASHBOARD: '/dashboard/driver',
+  PAYMENT: '/payment/:bookingId',
+  PROFILE: '/profile',
+};
